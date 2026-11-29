@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="gaming">
+<meta name="description" content="Build bridges, brace towers and knock down frames on your own physics workbench.">
+<title>Toppleworks — physics workshop</title>
+<style>
+  /* Hallmark: Hum paper workshop; serif by request; fixed canvas geometry. */
+  /* Critique: keep the real parts; replace dashboard chrome with bench stationery. */
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 100%; height: 100%; overflow-x: clip; overflow-y: hidden; background: var(--ink); }
+  body { display: grid; place-items: center; font-family: var(--font-label); }
+  #game { display: block; width: min(100vw, 177.777778vh); height: min(100vh, 56.25vw); touch-action: none; cursor: crosshair; }
+  #game:focus { outline: none; }
+  #game:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0" aria-label="Toppleworks. Canvas physics sandbox. Enter opens Free Play. Keys 1 to 7 choose parts; V moves, R rotates, Delete removes, P anchors, Space freezes, Escape pauses."></canvas>
+<p id="status" role="status" aria-live="polite">Toppleworks. Choose a lab, or press Enter for Free Play.</p>
+<script src="./vendor/matter.min.js"></script>
+<script src="./src/config.js"></script>
+<script src="./src/physics.js"></script>
+<script src="./src/parts.js"></script>
+<script src="./src/effects.js"></script>
+<script src="./src/levels.js"></script>
+<script src="./src/tools.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/shots.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
